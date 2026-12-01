@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sua carta · Cartas de Selene</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0b1e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/sala.css">
+</head>
+<body class="sala">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3d79a"/><stop offset=".5" stop-color="#c9973f"/><stop offset="1" stop-color="#f0cf86"/>
+    </linearGradient>
+    <linearGradient id="gBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2266"/><stop offset="1" stop-color="#120f2e"/>
+    </linearGradient>
+  </defs>
+  <symbol id="cardBack" viewBox="0 0 60 96">
+    <rect x="1" y="1" width="58" height="94" rx="6" fill="url(#gBack)" stroke="url(#gGold)" stroke-width="1.6"/>
+    <rect x="6" y="6" width="48" height="84" rx="3.5" fill="none" stroke="url(#gGold)" stroke-width=".7" opacity=".7"/>
+    <path d="M30 34l3.2 10.8L44 48l-10.8 3.2L30 62l-3.2-10.8L16 48l10.8-3.2z" fill="url(#gGold)"/>
+    <circle cx="30" cy="48" r="13" fill="none" stroke="url(#gGold)" stroke-width=".7" opacity=".6"/>
+    <circle cx="30" cy="16" r="1.6" fill="url(#gGold)"/><circle cx="30" cy="80" r="1.6" fill="url(#gGold)"/>
+  </symbol>
+</svg>
+
+<div class="bg-stars" aria-hidden="true"></div>
+<header class="topbar no-print"><span class="brand"><span class="js-logo logo"></span> <span class="js-brand"></span></span></header>
+
+<!-- ═════════ SEM ACESSO ═════════ -->
+<section class="screen" id="s-acesso">
+  <div class="wrap center">
+    <p class="eyebrow">Sala da carta</p>
+    <h2 class="step-title">Abra pelo link da sua <em>compra</em></h2>
+    <p class="muted">Esta sala é liberada para quem comprou a leitura. Use o botão de acesso que chegou no seu e-mail logo depois da confirmação do pagamento.</p>
+    <p class="muted small js-suporte-wrap" hidden>Não encontrou? Escreva para <a class="js-suporte" href="#"></a>.</p>
+    <a class="btn" href="index.html">✦ Conhecer a leitura ✦</a>
+  </div>
+</section>
+
+<!-- ═════════ BOAS-VINDAS ═════════ -->
+<section class="screen" id="s-boas">
+  <div class="wrap center">
+    <span class="pill-ok">✓ Pagamento confirmado</span>
+    <p class="eyebrow">Sua sala da carta está aberta</p>
+    <h2 class="step-title">Que bom ter você aqui. <em>Sua carta</em> está esperando.</h2>
+    <p class="muted">Este momento é só seu. Separe alguns minutos em silêncio, longe de distrações. Quanto mais sincera a sua intenção, mais clara fica a leitura.</p>
+    <ol class="passos">
+      <li><b>Conte a sua intenção</b><span>Quem você quer ouvir e o que pesa no seu coração.</span></li>
+      <li><b>Respire e escolha 3 cartas</b><span>Do baralho cigano, guiada só pela sua intuição.</span></li>
+      <li><b>Receba a sua carta</b><span>A mensagem montada a partir da sua tiragem.</span></li>
+    </ol>
+    <button class="btn full" id="goDados">✦ Começar ✦</button>
+    <p class="micro js-refazer-info"></p>
+  </div>
+</section>
+
+<!-- ═════════ DADOS ═════════ -->
+<section class="screen" id="s-dados">
+  <div class="wrap">
+    <p class="eyebrow center">Sua intenção</p>
+    <h2 class="step-title">Antes de abrir o baralho, <em>conte para as cartas</em></h2>
+    <p class="muted center js-prefill-note" hidden>Já deixamos preenchido o que você contou antes. Confira e ajuste se quiser.</p>
+    <div class="field" id="f-nome"><label for="nome">Seu primeiro nome</label>
+      <input class="input" id="nome" autocomplete="given-name" placeholder="Como você se chama?"><small>Escreva o seu nome.</small></div>
+    <div class="field" id="f-pessoa"><label for="pessoa">Nome da pessoa que você quer ouvir</label>
+      <input class="input" id="pessoa" placeholder="Só o primeiro nome"><small>Escreva o nome dessa pessoa.</small></div>
+    <div class="field" id="f-genero"><label>Essa pessoa é</label>
+      <div class="seg" id="genero"><button type="button" data-v="m">Ele</button><button type="button" data-v="f">Ela</button></div>
+      <small>Escolha uma opção.</small></div>
+    <div class="field" id="f-rel"><label for="rel">O que vocês são (ou foram)?</label>
+      <input class="input" id="rel" placeholder="Ex.: ex-namorado, marido, ficante, crush…"><small>Conte qual é a relação.</small></div>
+    <div class="field" id="f-perg"><label for="perg">A pergunta do seu coração</label>
+      <select class="input" id="perg"></select><small>Escolha uma pergunta.</small></div>
+    <div class="field" id="f-sit"><label for="sit">O que está acontecendo?</label>
+      <textarea class="input" id="sit" maxlength="400" placeholder="Conte com as suas palavras o que está acontecendo."></textarea><small>Escreva pelo menos uma frase.</small></div>
+    <button class="btn full" id="goRespira">Continuar →</button>
+    <p class="micro">🔒 O que você escreve fica só neste aparelho e serve apenas para montar a sua carta.</p>
+  </div>
+</section>
+
+<!-- ═════════ RESPIRAÇÃO ═════════ -->
+<section class="screen" id="s-respira">
+  <div class="wrap center">
+    <h2 class="step-title small-t">Pense em <em class="js-p"></em> e respire fundo três vezes</h2>
+    <div class="breath" aria-hidden="true"><div class="breath-ring"></div><div class="breath-ball"><span id="breathTxt">Inspire…</span></div></div>
+    <div class="breath-dots"><i></i><i></i><i></i></div>
+    <button class="btn full" id="goCartas" disabled>Embaralhar as cartas</button>
+  </div>
+</section>
+
+<!-- ═════════ CARTAS ═════════ -->
+<section class="screen" id="s-cartas">
+  <div class="wrap center">
+    <div id="pickPhase">
+      <p class="eyebrow" id="pickEyebrow">Embaralhando</p>
+      <h2 class="step-title" id="pickTitle"></h2>
+      <div class="deck" id="deck"></div>
+      <p class="shuffle-msg" id="shuffleMsg"></p>
+      <div class="pick-grid" id="pickGrid" hidden></div>
+      <p class="pick-counter" id="pickCounter" hidden></p>
+    </div>
+    <div id="revealPhase" hidden>
+      <p class="eyebrow" id="revealEyebrow">As cartas falaram</p>
+      <h2 class="step-title">A mensagem foi <em>canalizada</em></h2>
+      <div class="spread open-read" id="spread"></div>
+      <button class="btn full" id="goLeitura" style="opacity:0;pointer-events:none">✦ Receber minha carta ✦</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ LEITURA ═════════ -->
+<section class="screen" id="s-leitura">
+  <div class="wrap leitura">
+    <div class="center no-print">
+      <p class="eyebrow">Sua carta canalizada</p>
+      <h2 class="step-title">Para você, <em class="js-u"></em></h2>
+    </div>
+
+    <article class="papel" id="papel"></article>
+
+    <div id="extras"></div>
+
+    <div class="acoes no-print">
+      <button class="btn full" id="btnCopiar">Copiar minha carta</button>
+      <button class="btn ghost full" id="btnPdf">Salvar em PDF / imprimir</button>
+      <div class="refazer" id="refazerBox">
+        <p id="refazerTxt"></p>
+        <button class="btn ghost full" id="btnRefazer">Refazer minha leitura</button>
+      </div>
+    </div>
+
+    <p class="aviso">Leitura feita em <span class="js-data"></span>. Este é um conteúdo de natureza espiritual, para reflexão e autoconhecimento. Não prevê o futuro com certeza e não substitui orientação psicológica, médica ou jurídica.<span class="js-suporte-wrap" hidden> Dúvidas: <a class="js-suporte" href="#"></a>.</span></p>
+  </div>
+</section>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="js/config.js"></script>
+<script src="js/icones.js"></script>
+<script src="js/sala-textos.js"></script>
+<script src="js/sala.js"></script>
+</body>
+</html>
