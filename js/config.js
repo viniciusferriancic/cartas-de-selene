@@ -60,7 +60,7 @@ window.CONFIG = {
   webhookUrl: "",
 
   // Meta Pixel opcional (ID numérico). Vazio = sem rastreamento.
-  pixelId: "",
+  pixelId: "1870990217243305",
 
   politicaPrivacidade: "politica-de-privacidade.html",
 
