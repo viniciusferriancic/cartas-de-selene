@@ -19,9 +19,10 @@ window.CONFIG = {
   // Prints de depoimentos REAIS de clientes (coloque as imagens em img/depoimentos/)
   // Ex.: ["img/depoimentos/1.jpg", "img/depoimentos/2.jpg"]. Vazio = seção escondida.
   depoimentos: [
-    "img/DEPOIMENTOS/Screenshot_3.jpg",
-    "img/DEPOIMENTOS/Screenshot_18.jpg",
-    "img/DEPOIMENTOS/Screenshot_2.jpg",
+    "img/DEPOIMENTOS-SITE/depo-1.jpg",
+    "img/DEPOIMENTOS-SITE/depo-2.jpg",
+    "img/DEPOIMENTOS-SITE/depo-3.jpg",
+    "img/DEPOIMENTOS-SITE/depo-4.jpg",
   ],
 
   // Preços
