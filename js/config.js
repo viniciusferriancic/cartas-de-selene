@@ -73,7 +73,7 @@ window.CONFIG = {
     hashEssencial: "365357a60aca9ca936840b9f2593d28577a7660e81e4aa21578f62e9125762c9",
     hashCompleta:  "6a95c58da457e580f0a5a93f6417392a5e986059b2a4a137f325586adf1f467c",
     refazer: 1,              // quantas vezes a pessoa pode refazer a leitura
-    emailSuporte: "",        // aparece no rodapé da sala. Vazio = não mostra
+    emailSuporte: "jessicaselenetarot@yahoo.com",        // aparece no rodapé da sala. Vazio = não mostra
     upgradeCheckout: "",     // link de checkout para quem tem a essencial passar para a completa. Vazio = esconde
     upgradePreco: "",        // ex.: "12,00"
   },
